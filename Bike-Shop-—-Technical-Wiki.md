@@ -1,5 +1,3 @@
-# Bike Shop — Technical Wiki
-
 <div align="center">
 
 **Multi-Agent Collaboration Platform**
